@@ -1,0 +1,12 @@
+CREATE TABLE margin_penjualan (
+    idmargin_penjualan INT AUTO_INCREMENT PRIMARY KEY,
+    created_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    persen DECIMAL(5,2) NOT NULL,
+    status TINYINT NOT NULL DEFAULT 1,
+    iduser INT NOT NULL,
+    updated_at DATETIME DEFAULT CURRENT_TIMESTAMP
+        ON UPDATE CURRENT_TIMESTAMP,
+
+    FOREIGN KEY (iduser)
+        REFERENCES `user`(iduser)
+);

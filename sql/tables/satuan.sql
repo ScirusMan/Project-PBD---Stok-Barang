@@ -1,0 +1,5 @@
+CREATE TABLE satuan (
+    idsatuan INT AUTO_INCREMENT PRIMARY KEY,
+    nama_satuan VARCHAR(45) NOT NULL,
+    status TINYINT NOT NULL DEFAULT 1
+);

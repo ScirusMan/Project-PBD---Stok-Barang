@@ -1,0 +1,13 @@
+DELIMITER $$
+
+CREATE FUNCTION fn_subtotal(
+    p_harga DECIMAL(15,2),
+    p_jumlah DECIMAL(15,3)
+)
+RETURNS DECIMAL(15,2)
+DETERMINISTIC
+BEGIN
+    RETURN p_harga * p_jumlah;
+END$$
+
+DELIMITER ;

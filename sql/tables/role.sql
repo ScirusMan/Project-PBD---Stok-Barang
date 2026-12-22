@@ -1,0 +1,4 @@
+CREATE TABLE role (
+    idrole INT AUTO_INCREMENT PRIMARY KEY,
+    nama_role VARCHAR(100) NOT NULL
+);
